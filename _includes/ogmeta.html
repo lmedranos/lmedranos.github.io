@@ -1,4 +1,20 @@
-<meta property="og:title" content="{% if page.title %}{{ page.title }}{% else %}{{ site.title }}{% endif %}" />
-<meta property="og:type" content="website" />
-<meta property="og:url" content="{{ site.url }}/{{ site.baseurl }}/{{ page.url }}" />
-<meta property="og:image" content="{{ site.url }}/{{ site.baseurl }}/{% if page.header-img %}{{ page.header-img }}{% else %}{{ site.header-img }}{% endif %}">
+{% comment %}
+  Search results and link previews (LinkedIn, X, Slack, WhatsApp...).
+  Each page can set its own text with "seo_description" and its own picture with "share_image"
+  in its front matter; otherwise the site-wide values from _config.yml are used.
+{% endcomment %}
+{% assign share_desc = page.seo_description | default: site.share_description | default: site.description | strip_html | strip_newlines %}
+{% assign share_img = page.share_image | default: site.share_image %}
+{% if page.title %}{% assign share_title = page.title | append: " · " | append: site.share_title %}{% else %}{% assign share_title = site.share_title %}{% endif %}
+<meta name="description" content="{{ share_desc | escape }}">
+<meta name="author" content="{{ site.share_title }}">
+<meta property="og:site_name" content="{{ site.share_title }}">
+<meta property="og:title" content="{{ share_title | escape }}">
+<meta property="og:description" content="{{ share_desc | escape }}">
+<meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
+<meta property="og:url" content="{{ page.url | replace: 'index.html', '' | prepend: site.baseurl | prepend: site.url }}">
+<meta property="og:image" content="{{ share_img | prepend: '/' | prepend: site.baseurl | prepend: site.url }}">
+<meta property="og:image:alt" content="{{ site.share_image_alt | escape }}">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+{% if site.twitter_username %}<meta name="twitter:site" content="@{{ site.twitter_username }}">{% endif %}

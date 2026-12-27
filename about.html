@@ -2,21 +2,35 @@
 layout: page
 title: "About"
 description: "Brief bio"
+seo_description: "Bio of Leonardo Medrano Sandonas, research associate at CASUS (HZDR) in Dresden, working on quantum-inspired AI methods for biomolecular modeling, drug discovery and materials design."
 header-img: "img/lms/gb.jpg"
 ---
 
-<p align="center">
-  <img src="{{ site.url }}/img/lms/quantum100v2.jpg" alt="Leonardo" width="300"/>
-<br>
-©Sven Ellger/TUD
+<figure class="page-figure">
+  <img src="{{ site.url }}/img/lms/quantum100v2.jpg" alt="Portrait of Leonardo Medrano Sandonas, arms crossed, in front of a supercomputer" width="300">
+  <figcaption>©Sven Ellger/TUD</figcaption>
+</figure>
+
+<div class="about-contact">
+<p><strong>Email:</strong> <a id="email-link" href="#">l.medrano-sandonas [at] hzdr.de</a></p>
+<p class="about-profiles">
+  {% if site.google_username %}<a href="https://scholar.google.com/citations?user={{ site.google_username }}" target="_blank" rel="noopener"><i class="fa-brands fa-google-scholar" aria-hidden="true"></i> Google Scholar</a>{% endif %}
+  {% if site.orcid_id %}<a href="https://orcid.org/{{ site.orcid_id }}" target="_blank" rel="noopener"><i class="fa-brands fa-orcid" aria-hidden="true"></i> ORCID</a>{% endif %}
+  {% if site.linkedin_username %}<a href="https://www.linkedin.com/in/{{ site.linkedin_username }}" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i> LinkedIn</a>{% endif %}
+  {% if site.github_username %}<a href="https://github.com/{{ site.github_username }}" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a>{% endif %}
 </p>
+</div>
 
 <hr>
 
-Email: <a href="mailto:l.medrano-sandonas@hzdr.de" target="_blank" style="color: blue;">l.medrano-sandonas@hzdr.de</a>
+<p>Dr. Medrano Sandonas is currently a research associate at the <a href="https://www.casus.science" target="_blank" rel="noopener">Center for Advanced Systems Understanding (CASUS)</a> at the Helmholtz-Zentrum Dresden-Rossendorf (HZDR), Germany. He was born in Lima (Peru) and obtained his degrees (Bachelor and Master) in Physics at the National University of San Marcos in his home country. He completed his doctorate at TU Dresden in 2018 as a scholarship holder of the International Max Planck Research School and the DAAD. He works on the research and development of quantum-inspired AI methods for biomolecular modeling and drug discovery. During his previous work experiences, he developed several computational frameworks combining machine learning methods with quantum/statistical mechanics to study inorganic and organic materials. In addition to his theoretical investigations, he is actively involved in multidisciplinary projects with partners from academia and industry to address current challenges in physics, chemistry and materials design. He was recently recognized by RSC Digital Discovery as an Emerging Investigator in the field of machine learning and by the committee of the UNESCO IYQ 2025 as member of the prestigious group <a href="https://quantum2025.org/quantum-100/dr-leonardo-rafael-medrano-sandonas/" target="_blank" rel="noopener">QUANTUM 100</a>. He has an outstanding scientific publication record, is a reviewer for numerous journals and has given guest lectures at numerous international institutions.</p>
 
-<hr>
-
-Dr. Medrano Sandonas is currently a research associate at the <a href="https://www.casus.science" target="_blank" style="color: blue;">Center for Advanced Systems Understanding (CASUS)</a> at the Helmholtz-Zentrum Dresden-Rossendorf (HZDR), Germany. He was born in Lima (Peru) and obtained his degrees (Bachelor and Master) in Physics at the National University of San Marcos in his home country. He completed his doctorate at TU Dresden in 2018 as a scholarship holder of the International Max Planck Research School and the DAAD. He works on the research and development of quantum-inspired AI methods for biomolecular modeling and drug discovery. During his previous work experiences, he developed several computational frameworks combining machine learning methods with quantum/statistical mechanics to study inorganic and organic materials. In addition to his theoretical investigations, he is actively involved in multidisciplinary projects with partners from academia and industry to address current challenges in physics, chemistry and materials design. He was recently recognized by RSC Digital Discovery as an Emerging Investigator in the field of machine learning and by the committee of the UNESCO IYQ 2025 as member of the prestigious group <a href="https://quantum2025.org/quantum-100/dr-leonardo-rafael-medrano-sandonas/" target="_blank" style="color: blue;">QUANTUM 100</a>. He has an outstanding scientific publication record, is a reviewer for numerous journals and has given guest lectures at numerous international institutions.
-
-
+<script>
+  // Builds the email link in the browser, so spam bots reading the page source don't find the address.
+  (function () {
+    var user = 'l.medrano-sandonas', domain = 'hzdr.de';
+    var link = document.getElementById('email-link');
+    link.href = 'mailto:' + user + '@' + domain;
+    link.textContent = user + '@' + domain;
+  })();
+</script>

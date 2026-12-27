@@ -4,6 +4,12 @@ title2: Leonardo MEDRANO
 description: "Knowing the computational physics/chemist"
 url: "https://lmedranos.github.io"
 
+# Search results and link previews (see _includes/ogmeta.html)
+share_title: "Leonardo Medrano Sandonas"
+share_description: "Leonardo Medrano Sandonas is a research associate at CASUS (HZDR) in Dresden, developing quantum-inspired AI methods for biomolecular modeling, drug discovery and materials design."
+share_image: img/lms/share.jpg
+share_image_alt: "Leonardo Medrano Sandonas in a server room, looking up at a molecular model"
+
 
 
 
@@ -19,7 +25,7 @@ twitter_username: lmedranos88
 # Your ORCID iD, e.g. 0000-0000-0000-0000 (leave empty to hide the icon)
 orcid_id: 0000-0002-7673-3142
 # Your GoatCounter code: the "mycode" part of mycode.goatcounter.com (leave empty to turn visitor counting off)
-goatcounter_code:
+goatcounter_code: lmedranos
 google_username: gQ9rSZ0AAAAJ&hl
 linkedin_username: leonardo-medrano-sandonas-87993116a
 #project_repository: project-pages
@@ -27,7 +33,7 @@ disqus_shortname: project-pages
 altmetric: true
 
 # Build settings
-gems: [jekyll-paginate]
+plugins: [jekyll-paginate, jekyll-sitemap]
 markdown: kramdown
 highlighter: rouge
 permalink: pretty
@@ -37,6 +43,12 @@ exclude: ["less","node_modules","Gruntfile.js","package.json","README.md"]
 # Jekyll Settings
 
 defaults:
+  -
+    # Demo pages from the slideshow plugin: keep them out of the sitemap
+    scope:
+      path: "plugin"
+    values:
+      sitemap: false
   -
     scope:
       path: "projects"
