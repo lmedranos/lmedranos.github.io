@@ -16,11 +16,12 @@ headercolor: "#FFFFFF"
 # Tertiary Parameters
 github_username:  lmedranos
 twitter_username: lmedranos88
+# Your ORCID iD, e.g. 0000-0000-0000-0000 (leave empty to hide the icon)
+orcid_id: 
 google_username: gQ9rSZ0AAAAJ&hl
 linkedin_username: leonardo-medrano-sandonas-87993116a
 #project_repository: project-pages
 disqus_shortname: project-pages
-g-analytics: UA-75881392-1
 altmetric: true
 
 # Build settings
