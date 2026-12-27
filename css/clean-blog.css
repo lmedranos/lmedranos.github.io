@@ -615,3 +615,23 @@ hr.style-one {
   color: #666;
   font-style: italic;
 }
+
+/* Wider content area on the homepage and news archive (pages with "wide: true"): boxes up to 1200px wide */
+@media (min-width: 1200px) {
+  .container-wide {
+    width: auto;
+    max-width: 1280px;
+    padding-left: 40px;
+    padding-right: 40px;
+  }
+}
+/* With wider boxes, keep the image column moderate and tall photos in check */
+@media (min-width: 768px) {
+  .container-wide .home-card:has(> figure) {
+    grid-template-columns: minmax(0, 34%) minmax(0, 1fr);
+  }
+  .container-wide .home-card:has(> figure) > figure img {
+    max-height: 460px;
+    object-fit: contain;
+  }
+}
