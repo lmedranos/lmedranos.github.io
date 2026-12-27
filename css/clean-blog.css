@@ -583,3 +583,35 @@ hr.style-one {
     width: 100%;
   }
 }
+
+/* Publications: search box */
+.pub-search {
+  margin: 0 0 24px;
+}
+.pub-search label {
+  display: block;
+  margin-bottom: 6px;
+  font-family: 'Open Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+}
+.pub-search input {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid #bbb;
+  border-radius: 6px;
+  font-size: 18px;
+}
+.pub-search input:focus {
+  border-color: #0085a1;
+  outline: 2px solid rgba(0, 133, 161, 0.25);
+}
+.pub-search-status {
+  margin: 6px 0 0;
+  color: #666;
+  font-size: 15px;
+}
+.pub-search-empty {
+  color: #666;
+  font-style: italic;
+}
