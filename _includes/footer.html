@@ -66,7 +66,30 @@
                     {% endif %}
                 </ul>
                 <p class="copyright text-muted">&copy; {{ site.time | date: '%Y' }} Leonardo Medrano Sandonas. Site based on the <a href="https://github.com/projectpages/project-pages" target="_blank" rel="noopener">Project Pages</a> template.</p>
+                {% if site.goatcounter_code %}
+                <p class="copyright text-muted" id="visitor-count" hidden>Visitors: <span id="visitor-count-number"></span></p>
+                {% endif %}
             </div>
         </div>
     </div>
 </footer>
+
+{% if site.goatcounter_code %}
+<!-- Visitor counting by GoatCounter (no cookies). Stats: https://{{ site.goatcounter_code }}.goatcounter.com -->
+<script data-goatcounter="https://{{ site.goatcounter_code }}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script>
+  // Shows the site's total visitor count. It stays hidden if the count can't be loaded.
+  // Needs "Allow adding visitor counts on your website" switched on in GoatCounter's settings.
+  (function () {
+    if (!window.fetch) return;
+    fetch('https://{{ site.goatcounter_code }}.goatcounter.com/counter/TOTAL.json')
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function (data) {
+        if (!data || !data.count) return;
+        document.getElementById('visitor-count-number').textContent = data.count;
+        document.getElementById('visitor-count').hidden = false;
+      })
+      .catch(function () {});
+  })();
+</script>
+{% endif %}
