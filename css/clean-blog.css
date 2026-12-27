@@ -561,3 +561,25 @@ hr.style-one {
   color: #666;
   font-size: 16px;
 }
+
+/* News and publication cards: image on the left, text on the right (wide screens only).
+   On phones the image stays below the text. */
+@media (min-width: 768px) {
+  .home-card:has(> figure) {
+    display: grid;
+    grid-template-columns: minmax(0, 38%) minmax(0, 1fr);
+    column-gap: 28px;
+    align-items: start;
+  }
+  .home-card:has(> figure) > * {
+    grid-column: 2;
+  }
+  .home-card:has(> figure) > figure {
+    grid-column: 1;
+    grid-row: 1 / span 30;
+    margin: 0;
+  }
+  .home-card:has(> figure) > figure img {
+    width: 100%;
+  }
+}
