@@ -92,19 +92,21 @@ More recently, we developed <a href="https://arxiv.org/abs/2609.16527" target="_
 
 <details class="research-card" id="admet-prediction">
   <summary>
-    <h2>ADMET prediction</h2>
+    <h2>Property prediction in Drug Discovery</h2>
     <img src="{{ site.url }}/img/research/tp4/qued.png" alt="QUED framework" style="width: 400px; max-width: 100%;"/>
   </summary>
   <div class="research-text" markdown="1">
 
 A central challenge in computer-aided drug discovery is the identification of molecular descriptors that can effectively capture both geometric- and electronic structure-derived features, enabling the development of reliable and interpretable predictive models. While numerous descriptors focusing solely on structural characteristics have been recently proposed, improvements in model accuracy often come at the cost of increased computational demands, thereby restricting their practical applicability. To address this challenge, we have developed the <a href="https://chemrxiv.org/engage/chemrxiv/article-details/68c61dd73e708a7649eb1250" target="_blank" style="color: blue;">“QUantum Electronic Descriptor” (QUED) framework</a>, which integrates both structural and electronic data of molecules to develop ML regression models for property prediction (see <a href="https://github.com/lmedranos/QUED" target="_blank" style="color: blue;">QUED Github repository</a>).
 
+Subsequently, our preprint <a href="https://chemrxiv.org/doi/abs/10.26434/chemrxiv.15010245/v1" target="_blank" style="color: blue;">“From Vacuum Geometry to Solution-Phase Electronic Properties and Thermodynamics via Equivariant Neural Networks”</a> extends this approach to solution-phase properties. Equivariant neural networks predict solution-phase QM properties of drug-like molecules in implicit water directly from gas-phase geometries, without solvent-specific optimizations or calculations. These descriptors feed QUEDSol, a simple quadratic regression model that predicts hydration free energies with state-of-the-art accuracy on the FlexiSol benchmark. The code is available in the <a href="https://github.com/mathilfiker/quedsol" target="_blank" style="color: blue;">QUEDSol Github repository</a>.
+
   </div>
 </details>
 
 <details class="research-card" id="quantum-mechanical-datasets">
   <summary>
-    <h2>Quantum-mechanical datasets</h2>
+    <h2>Quantum-mechanical datasets for molecular modeling</h2>
     <img src="{{ site.url }}/img/research/tp2/aqm.png" alt="Quantum-mechanical benchmark datasets" style="width: 500px; max-width: 100%;"/>
   </summary>
   <div class="research-text" markdown="1">
