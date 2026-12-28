@@ -62,19 +62,6 @@ category: projs
   }
 </style>
 
-<details class="research-card" id="equidtb">
-  <summary>
-    <h2>EquiDTB: Augmenting DFTB with machine learning</h2>
-    <img src="{{ site.url }}/img/research/tp1/equidtb2.png" alt="EquiDTB model overview" style="width: 600px; max-width: 100%;"/>
-  </summary>
-  <div class="research-text" markdown="1">
-
-Density functional tight-binding (DFTB) method is a semi-empirical method that provides access to electronic, structural, and vibrational properties of large and complex molecules requiring only a fraction of the computational cost of density functional theory methods. <a href="https://chemrxiv.org/engage/chemrxiv/article-details/68095e1d927d1c2e667c750a" target="_blank" style="color: blue;">EquiDTB model</a> has improved the accuracy of DFTB3 method, achieving hybrid DFT-PBE0 level, by replacing the standard pairwise repulsive potentials with many-body equivariant neural network potentials. I have created the <a href="https://github.com/lmedranos/EquiDTB" target="_blank" style="color: blue;">EquiDTB Github repository</a> where you can find the NN potentials and scripts to run simulations of molecular systems.
-
-Two models are currently available. **EquiDTB25** is trained on about 4.1 million conformations of small, neutral, closed-shell organic molecules from QM7-X and covers H, C, N and O (<a href="https://pubs.rsc.org/cp/article/28/6/3949/920072/Advancing-density-functional-tight-binding-method" target="_blank" style="color: blue;">Phys. Chem. Chem. Phys. 28, 3949 (2026)</a>). **EquiDTB26** (recommended) is trained on about 5.7 million conformations from the QCML dataset, extends the coverage to Na, P, S and Cl, and gives lower force errors (<a href="https://arxiv.org/abs/2609.16527" target="_blank" style="color: blue;">arXiv:2609.16527</a>). Both models are built with MACE and reproduce PBE0+MBD level energies and forces on top of DFTB3/3ob.
-
-  </div>
-</details>
 
 <details class="research-card" id="freedom-of-design">
   <summary>
@@ -103,6 +90,22 @@ Subsequently, our preprint <a href="https://chemrxiv.org/doi/abs/10.26434/chemrx
 
   </div>
 </details>
+
+
+<details class="research-card" id="equidtb">
+  <summary>
+    <h2>EquiDTB: Augmenting DFTB with machine learning</h2>
+    <img src="{{ site.url }}/img/research/tp1/equidtb2.png" alt="EquiDTB model overview" style="width: 600px; max-width: 100%;"/>
+  </summary>
+  <div class="research-text" markdown="1">
+
+Density functional tight-binding (DFTB) method is a semi-empirical method that provides access to electronic, structural, and vibrational properties of large and complex molecules requiring only a fraction of the computational cost of density functional theory methods. <a href="https://chemrxiv.org/engage/chemrxiv/article-details/68095e1d927d1c2e667c750a" target="_blank" style="color: blue;">EquiDTB model</a> has improved the accuracy of DFTB3 method, achieving hybrid DFT-PBE0 level, by replacing the standard pairwise repulsive potentials with many-body equivariant neural network potentials. I have created the <a href="https://github.com/lmedranos/EquiDTB" target="_blank" style="color: blue;">EquiDTB Github repository</a> where you can find the NN potentials and scripts to run simulations of molecular systems.
+
+Two models are currently available. **EquiDTB25** is trained on about 4.1 million conformations of small, neutral, closed-shell organic molecules from QM7-X and covers H, C, N and O (<a href="https://pubs.rsc.org/cp/article/28/6/3949/920072/Advancing-density-functional-tight-binding-method" target="_blank" style="color: blue;">Phys. Chem. Chem. Phys. 28, 3949 (2026)</a>). **EquiDTB26** (recommended) is trained on about 5.7 million conformations from the QCML dataset, extends the coverage to Na, P, S and Cl, and gives lower force errors (<a href="https://arxiv.org/abs/2609.16527" target="_blank" style="color: blue;">arXiv:2609.16527</a>). Both models are built with MACE and reproduce PBE0+MBD level energies and forces on top of DFTB3/3ob.
+
+  </div>
+</details>
+
 
 <details class="research-card" id="quantum-mechanical-datasets">
   <summary>
