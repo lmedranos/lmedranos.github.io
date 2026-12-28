@@ -4,6 +4,7 @@ title: "Publications"
 description: "List of published papers per year"
 seo_description: "Publications by Leonardo Medrano Sandonas on quantum-mechanical datasets, machine learning potentials and AI-driven molecular design, from 2013 to today."
 header-img: "img/lms/gb.jpg"
+wide: true
 ---
 
 <div class="pub-search" id="pub-search" hidden>
@@ -31,7 +32,7 @@ header-img: "img/lms/gb.jpg"
     list-style: none;
     padding: 0;
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(min(340px, 100%), 1fr));
     gap: 24px;
   }
   .pub-card {
@@ -60,9 +61,26 @@ header-img: "img/lms/gb.jpg"
     background: repeating-linear-gradient(45deg, #f7f7f7, #f7f7f7 10px, #efefef 10px, #efefef 20px);
   }
   .pub-card-text {
-    padding: 14px 16px 16px;
-    font-size: 15px;
+    padding: 16px 20px 20px;
+  }
+  .pub-card-text p { margin: 0; }
+  .pub-title {
+    font-size: 19px;
+    font-weight: 700;
+    line-height: 1.3;
+    color: #222;
+    margin-bottom: 8px !important;
+  }
+  .pub-authors {
+    font-size: 14px;
     line-height: 1.5;
+    color: #555;
+    margin-bottom: 4px !important;
+  }
+  .pub-venue {
+    font-size: 14px;
+    line-height: 1.5;
+    color: #555;
   }
 </style>
 
@@ -70,51 +88,99 @@ header-img: "img/lms/gb.jpg"
 <ul class="pub-cards">
   <li class="pub-card">
     <figure class="pub-card-figure"><img src="{{ site.url }}/img/publications/2026/qupex.png" alt="QUPEX framework for exploring quantum-mechanical property spaces" loading="lazy"></figure>
-    <div class="pub-card-text">M. Pillaca Quispe, A. Hinostroza Caldas, <b>L. Medrano Sandonas*</b>. "QUPEX: A Streamlit-Based Framework for Visualizing Quantum-Mechanical Property Spaces of Organic Molecules". ArXiv <a href="https://arxiv.org/abs/2610.18100" target="_blank" style="color: blue;font-style: italic;">arXiv:2610.18100</a></div>
+    <div class="pub-card-text">
+      <p class="pub-title">QUPEX: A Streamlit-Based Framework for Visualizing Quantum-Mechanical Property Spaces of Organic Molecules</p>
+      <p class="pub-authors">M. Pillaca Quispe, A. Hinostroza Caldas, <b>L. Medrano Sandonas*</b>.</p>
+      <p class="pub-venue">ArXiv <a href="https://arxiv.org/abs/2610.18100" target="_blank" style="color: blue;font-style: italic;">arXiv:2610.18100</a></p>
+    </div>
   </li>
   <li class="pub-card">
     <figure class="pub-card-figure"><img src="{{ site.url }}/img/publications/2026/solvation.png" alt="Solution-phase property prediction from gas-phase geometries" loading="lazy"></figure>
-    <div class="pub-card-text">M. Hilfiker, L. D'Amore, D. Van Rompaey, M. Klähn, O. Engkvist, A. Tkatchenko, <b>L. Medrano Sandonas*</b>. "From Vacuum Geometry to Solution-Phase Electronic Properties and Thermodynamics via Equivariant Neural Networks". ChemRxiv <a href="https://chemrxiv.org/doi/abs/10.26434/chemrxiv.15010245/v1" target="_blank" style="color: blue;font-style: italic;">chemrxiv.15010245/v1</a></div>
+    <div class="pub-card-text">
+      <p class="pub-title">From Vacuum Geometry to Solution-Phase Electronic Properties and Thermodynamics via Equivariant Neural Networks</p>
+      <p class="pub-authors">M. Hilfiker, L. D'Amore, D. Van Rompaey, M. Klähn, O. Engkvist, A. Tkatchenko, <b>L. Medrano Sandonas*</b>.</p>
+      <p class="pub-venue">ChemRxiv <a href="https://chemrxiv.org/doi/abs/10.26434/chemrxiv.15010245/v1" target="_blank" style="color: blue;font-style: italic;">chemrxiv.15010245/v1</a></p>
+    </div>
   </li>
   <li class="pub-card">
     <figure class="pub-card-figure"><img src="{{ site.url }}/img/publications/2026/qalpa.png" alt="QALPA workflow: property-guided diffusion with quantum-mechanical feedback" loading="lazy"></figure>
-    <div class="pub-card-text">M. Hanna, J. Cremer, Z. Erarslan, <b>L. Medrano Sandonas*</b>. "QALPA: Property-guided diffusion modeling for efficient exploration of chemical spaces of flexible molecules". ArXiv <a href="https://arxiv.org/abs/2609.16527" target="_blank" style="color: blue;font-style: italic;">arXiv:2609.16527</a></div>
+    <div class="pub-card-text">
+      <p class="pub-title">QALPA: Property-guided diffusion modeling for efficient exploration of chemical spaces of flexible molecules</p>
+      <p class="pub-authors">M. Hanna, J. Cremer, Z. Erarslan, <b>L. Medrano Sandonas*</b>.</p>
+      <p class="pub-venue">ArXiv <a href="https://arxiv.org/abs/2609.16527" target="_blank" style="color: blue;font-style: italic;">arXiv:2609.16527</a></p>
+    </div>
   </li>
   <li class="pub-card">
     <figure class="pub-card-figure"><img src="{{ site.url }}/img/publications/2026/cof-defects.png" alt="Defective covalent organic frameworks: thermal and mechanical modeling" loading="lazy"></figure>
-    <div class="pub-card-text">A. Szewczyk, <b>L. Medrano Sandonas*</b>, D. Bodesheim, B. Mortazavi, G. Cuniberti. "Data-Driven Thermal and Mechanical Modeling of Defective Covalent Organic Frameworks". <a href="https://arxiv.org/abs/2604.21494" target="_blank" style="color: blue;font-style: italic;">npj Computational Materials, 12, 425</a></div>
+    <div class="pub-card-text">
+      <p class="pub-title">Data-Driven Thermal and Mechanical Modeling of Defective Covalent Organic Frameworks</p>
+      <p class="pub-authors">A. Szewczyk, <b>L. Medrano Sandonas*</b>, D. Bodesheim, B. Mortazavi, G. Cuniberti.</p>
+      <p class="pub-venue"><a href="https://arxiv.org/abs/2604.21494" target="_blank" style="color: blue;font-style: italic;">npj Computational Materials, 12, 425</a></p>
+    </div>
   </li>
   <li class="pub-card">
     <figure class="pub-card-figure"><img src="{{ site.url }}/img/publications/2026/sustainable.png" alt="Sustainable exploration of chemical spaces with machine learning" loading="lazy"></figure>
-    <div class="pub-card-text"><b>L. Medrano Sandonas*</b>, D. Balcells, T. Barnowsky, A. Bochkarev, J. M. Cole, V. L. Deringer, W. Dobrautz, A. Ehrenhofer, T. Frank, P. Friederich, R. Friedrich, J. George, L. Ghiringhelli, A. Hinostroza Caldas, V. Juraskova, H. Kneiding, Y. Lysogorskiy, J. T. Margraf, H. Türk, A. von Lilienfeld, M. Todorović, A. Tkatchenko, M. Rossi, G. Cuniberti. "Towards sustainable exploration of chemical spaces with machine learning". <a href="https://pubs.rsc.org/dd/article/doi/10.1039/D6DD00157B/1356806/Towards-sustainable-exploration-of-chemical-spaces" target="_blank" style="color: blue;font-style: italic;">Digit. Discov.</a></div>
+    <div class="pub-card-text">
+      <p class="pub-title">Towards sustainable exploration of chemical spaces with machine learning</p>
+      <p class="pub-authors"><b>L. Medrano Sandonas*</b>, D. Balcells, T. Barnowsky, A. Bochkarev, J. M. Cole, V. L. Deringer, W. Dobrautz, A. Ehrenhofer, T. Frank, P. Friederich, R. Friedrich, J. George, L. Ghiringhelli, A. Hinostroza Caldas, V. Juraskova, H. Kneiding, Y. Lysogorskiy, J. T. Margraf, H. Türk, A. von Lilienfeld, M. Todorović, A. Tkatchenko, M. Rossi, G. Cuniberti.</p>
+      <p class="pub-venue"><a href="https://pubs.rsc.org/dd/article/doi/10.1039/D6DD00157B/1356806/Towards-sustainable-exploration-of-chemical-spaces" target="_blank" style="color: blue;font-style: italic;">Digit. Discov.</a></p>
+    </div>
   </li>
   <li class="pub-card">
     <figure class="pub-card-figure"><img src="{{ site.url }}/img/publications/2026/nano-field.png" alt="Molecular field-coupled nanocomputing candidates" loading="lazy"></figure>
-    <div class="pub-card-text">F. Ravera, <b>L. Medrano Sandonas*</b>, A. Vezzoli, Y. Ardesi, M. Graziano, G. Piccinini, G. Cuniberti. "Toward the Rational Design of Molecular Field-Coupled Nanocomputing Candidates". <a href="https://pubs.acs.org/nalefd/article/26/37/12359/5428894/Toward-the-Rational-Design-of-Molecular-Field" target="_blank" style="color: blue;font-style: italic;">Nano Lett. 26, 37, 12359–12368</a></div>
+    <div class="pub-card-text">
+      <p class="pub-title">Toward the Rational Design of Molecular Field-Coupled Nanocomputing Candidates</p>
+      <p class="pub-authors">F. Ravera, <b>L. Medrano Sandonas*</b>, A. Vezzoli, Y. Ardesi, M. Graziano, G. Piccinini, G. Cuniberti.</p>
+      <p class="pub-venue"><a href="https://pubs.acs.org/nalefd/article/26/37/12359/5428894/Toward-the-Rational-Design-of-Molecular-Field" target="_blank" style="color: blue;font-style: italic;">Nano Lett. 26, 37, 12359–12368</a></p>
+    </div>
   </li>
   <li class="pub-card">
     <figure class="pub-card-figure"><img src="{{ site.url }}/img/publications/2026/adenine.png" alt="Conformational transitions of an adenine RNA dimer with machine learning potentials" loading="lazy"></figure>
-    <div class="pub-card-text"><b>L. Medrano Sandonas*</b>, M. Tolmos Nehme, L. F. Cofas-Vargas, G. E. Olivos-Ramirez, G. Cuniberti, S. Poblete, A. B. Poma. "Exploring Conformational Transitions of Adenine RNA Dimer via Machine Learning Potentials". <a href="https://pubs.acs.org/jctcce/article/22/17/9199/5262047/Exploring-Conformational-Transitions-of-Adenine" target="_blank" style="color: blue;font-style: italic;">J. Chem. Theory Comput., 22, 17, 9199–9213</a></div>
+    <div class="pub-card-text">
+      <p class="pub-title">Exploring Conformational Transitions of Adenine RNA Dimer via Machine Learning Potentials</p>
+      <p class="pub-authors"><b>L. Medrano Sandonas*</b>, M. Tolmos Nehme, L. F. Cofas-Vargas, G. E. Olivos-Ramirez, G. Cuniberti, S. Poblete, A. B. Poma.</p>
+      <p class="pub-venue"><a href="https://pubs.acs.org/jctcce/article/22/17/9199/5262047/Exploring-Conformational-Transitions-of-Adenine" target="_blank" style="color: blue;font-style: italic;">J. Chem. Theory Comput., 22, 17, 9199–9213</a></p>
+    </div>
   </li>
   <li class="pub-card">
     <figure class="pub-card-figure"><img src="{{ site.url }}/img/publications/2026/sensing.png" alt="Artificial sensing materials via quantum-informed explainable AI" loading="lazy"></figure>
-    <div class="pub-card-text">L. Chen, <b>L. Medrano Sandonas*</b>, S. Huang, A. Croy, G. Cuniberti. "Towards the design of artificial sensing materials via quantum-informed explainable AI". <a href="https://link.springer.com/article/10.1186/s13321-026-01232-3" target="_blank" style="color: blue;font-style: italic;">J. Cheminform., 18, 75</a></div>
+    <div class="pub-card-text">
+      <p class="pub-title">Towards the design of artificial sensing materials via quantum-informed explainable AI</p>
+      <p class="pub-authors">L. Chen, <b>L. Medrano Sandonas*</b>, S. Huang, A. Croy, G. Cuniberti.</p>
+      <p class="pub-venue"><a href="https://link.springer.com/article/10.1186/s13321-026-01232-3" target="_blank" style="color: blue;font-style: italic;">J. Cheminform., 18, 75</a></p>
+    </div>
   </li>
   <li class="pub-card">
     <figure class="pub-card-figure"><img src="{{ site.url }}/img/publications/2026/isoen.png" alt="Deep learning gas mixture discrimination under real-time monitoring" loading="lazy"></figure>
-    <div class="pub-card-text">L. Chen, G. Wang, <b>L. Medrano Sandonas</b>, H. Sun, S. Huang, G. Cuniberti. "Deep Learning Enabled Gas Mixture Discrimination Under Real-time Monitoring". <a href="https://ieeexplore.ieee.org/abstract/document/11665145" target="_blank" style="color: blue;font-style: italic;">Proceedings in 2026 IEEE International Symposium on Olfaction and Electronic Nose (ISOEN), 243-245</a></div>
+    <div class="pub-card-text">
+      <p class="pub-title">Deep Learning Enabled Gas Mixture Discrimination Under Real-time Monitoring</p>
+      <p class="pub-authors">L. Chen, G. Wang, <b>L. Medrano Sandonas</b>, H. Sun, S. Huang, G. Cuniberti.</p>
+      <p class="pub-venue"><a href="https://ieeexplore.ieee.org/abstract/document/11665145" target="_blank" style="color: blue;font-style: italic;">Proceedings in 2026 IEEE International Symposium on Olfaction and Electronic Nose (ISOEN), 243-245</a></p>
+    </div>
   </li>
   <li class="pub-card">
     <figure class="pub-card-figure"><img src="{{ site.url }}/img/publications/2026/hydration.png" alt="Machine-learned electrostatic potentials for hydration free energy calculations" loading="lazy"></figure>
-    <div class="pub-card-text">M. Hilfiker, <b>L. Medrano Sandonas</b>, A. Tkatchenko, O. Engkvist, M. Klahn. "Machine-Learned Electrostatic Potentials for Accurate Hydration Free Energy Calculations". <a href="https://pubs.acs.org/jctcce/article/22/9/4481/5087415/Machine-Learned-Electrostatic-Potentials-for" target="_blank" style="color: blue;font-style: italic;">J. Chem. Theory Comput., 22, 9, 4481–4492</a></div>
+    <div class="pub-card-text">
+      <p class="pub-title">Machine-Learned Electrostatic Potentials for Accurate Hydration Free Energy Calculations</p>
+      <p class="pub-authors">M. Hilfiker, <b>L. Medrano Sandonas</b>, A. Tkatchenko, O. Engkvist, M. Klahn.</p>
+      <p class="pub-venue"><a href="https://pubs.acs.org/jctcce/article/22/9/4481/5087415/Machine-Learned-Electrostatic-Potentials-for" target="_blank" style="color: blue;font-style: italic;">J. Chem. Theory Comput., 22, 9, 4481–4492</a></p>
+    </div>
   </li>
   <li class="pub-card">
     <figure class="pub-card-figure"><img src="{{ site.url }}/img/publications/2026/dftb.png" alt="Equivariant neural networks for density functional tight-binding of large organic molecules" loading="lazy"></figure>
-    <div class="pub-card-text"><b>L. Medrano Sandonas*</b>, M. Puleva, Z. Erarslan, R. Parra, M. Stoehr, G. Cuniberti, A. Tkatchenko. "Advancing density functional tight-binding for large organic molecules through equivariant neural networks". <a href="https://pubs.rsc.org/en/content/articlelanding/2026/cp/d6cp00038j" target="_blank" style="color: blue;font-style: italic;">Phys. Chem. Chem. Phys., 28, 3949-3962</a></div>
+    <div class="pub-card-text">
+      <p class="pub-title">Advancing density functional tight-binding for large organic molecules through equivariant neural networks</p>
+      <p class="pub-authors"><b>L. Medrano Sandonas*</b>, M. Puleva, Z. Erarslan, R. Parra, M. Stoehr, G. Cuniberti, A. Tkatchenko.</p>
+      <p class="pub-venue"><a href="https://pubs.rsc.org/en/content/articlelanding/2026/cp/d6cp00038j" target="_blank" style="color: blue;font-style: italic;">Phys. Chem. Chem. Phys., 28, 3949-3962</a></p>
+    </div>
   </li>
   <li class="pub-card">
     <figure class="pub-card-figure"><img src="{{ site.url }}/img/publications/2026/descriptors.png" alt="Quantum-mechanical descriptors for physicochemical and biological property prediction" loading="lazy"></figure>
-    <div class="pub-card-text">A. Hinostroza Caldas, A. Kokorin, A. Tkatchenko, <b>L. Medrano Sandonas*</b>. "Assessing the performance of quantum-mechanical descriptors in physicochemical and biological property prediction". <a href="https://pubs.rsc.org/en/content/articlelanding/2026/dd/d5dd00411j" target="_blank" style="color: blue;font-style: italic;">Digit. Discov., 5, 803-818</a></div>
+    <div class="pub-card-text">
+      <p class="pub-title">Assessing the performance of quantum-mechanical descriptors in physicochemical and biological property prediction</p>
+      <p class="pub-authors">A. Hinostroza Caldas, A. Kokorin, A. Tkatchenko, <b>L. Medrano Sandonas*</b>.</p>
+      <p class="pub-venue"><a href="https://pubs.rsc.org/en/content/articlelanding/2026/dd/d5dd00411j" target="_blank" style="color: blue;font-style: italic;">Digit. Discov., 5, 803-818</a></p>
+    </div>
   </li>
 </ul>
 
