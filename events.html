@@ -4,41 +4,309 @@ title: "Events"
 description: "Attendance and organization of scientific events"
 seo_description: "Scientific events organized by Leonardo Medrano Sandonas, and his talks at conferences and seminars."
 header-img: "img/lms/gb.jpg"
+wide: true
 ---
+
+<style>
+  .ev-search {
+    margin: 0 0 8px;
+  }
+  .ev-search label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 6px;
+  }
+  .ev-search input {
+    width: 100%;
+    max-width: 520px;
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+  }
+  .ev-search-status {
+    font-size: 14px;
+    color: #666;
+    margin: 6px 0 0;
+  }
+  [hidden] {
+    display: none !important;
+  }
+  .ev-year {
+    font-size: 20px;
+    font-weight: 700;
+    margin: 28px 0 4px;
+    padding-bottom: 6px;
+    border-bottom: 2px solid #0085a1;
+  }
+  .ev-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  .ev-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr) auto;
+    gap: 6px 24px;
+    align-items: baseline;
+    padding: 14px 4px;
+    border-bottom: 1px solid #e6e6e6;
+  }
+  .ev-row--org {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  }
+  .ev-event a {
+    font-weight: 600;
+  }
+  .ev-title {
+    font-size: 15px;
+    line-height: 1.5;
+    color: #333;
+  }
+  .ev-badge {
+    display: inline-block;
+    justify-self: start;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 3px 10px;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+  .ev-badge--invited    { background: #e0f2f6; color: #00627a; }
+  .ev-badge--contributed { background: #e8f5e9; color: #2e6b30; }
+  .ev-badge--poster     { background: #fff4e0; color: #8a5a00; }
+  .ev-badge--lecturer   { background: #efe8fb; color: #5b3a9a; }
+  @media (max-width: 640px) {
+    .ev-row,
+    .ev-row--org {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 4px;
+    }
+    .ev-year {
+      font-size: 18px;
+    }
+  }
+</style>
+
+<div class="ev-search" id="ev-search" hidden>
+  <label for="ev-search-input">Search events and talks</label>
+  <input type="search" id="ev-search-input" placeholder="Event, title, city or year, e.g. LANANO, drug, 2025" autocomplete="off">
+  <p class="ev-search-status" id="ev-search-status" aria-live="polite"></p>
+</div>
+
+<!-- Upcoming talks: add rows in this list, then remove the hidden attribute. -->
+<section id="upcoming" hidden>
+  <h1 style="font-size: 24px;">Upcoming</h1>
+  <ul class="ev-list"></ul>
+</section>
+
 <h1 style="font-size: 24px;">Event organization</h1>
-<ul>
-  <li> <a href="https://ieee-lanano.org/edition-2026/" target="_blank" style="color: blue;">IEEE LANANO 2026</a>: IEEE Latin American Conference on Nanotechnology, November 3-6, Vina del Mar, Chile</li>
-  <li> <a href="https://ieee-lanano.org" target="_blank" style="color: blue;">IEEE LANANO 2025</a>: IEEE Latin American Conference on Nanotechnology, November 4-7, Cusco, Peru</li>
-  <li> <a href="https://susml.net" target="_blank" style="color: blue;">SusML workshop 2025</a>: Towards sustainable exploration of chemical spaces with machine learning, September 29 - October 1, Dresden, Germany </li>
-  <li> <a href="https://www.even3.com.pe/e/ieee-nanoperu-2024-498340" target="_blank" style="color: blue;">IEEE NANOPERU 2024</a>: Trends in Nanoscience and Nanotechnology, November 5-8, Lima, Peru</li>
-  <li> <a href="https://www.cecam.org/workshop-details/leveraging-machine-learning-for-sampling-rare-events-in-biomolecular-systems-1325" target="_blank" style="color: blue;">Flagship CECAM workshop 2024</a>: Leveraging Machine Learning for Sampling Rare Events in Biomolecular Systems, September 17-19, Mainz, Germany</li>
-  <li> <a href="https://www.even3.com.pe/e/ieee-nanoperu-2023-364787/" target="_blank" style="color: blue;">IEEE NANOPERU 2023</a>: Trends in Nanoscience and Nanotechnology, October 3-6, Lima, Peru</li>
-  <li> <a href="https://www.even3.com.br/ieee-nanoperu-2022-282106/" target="_blank" style="color: blue;">IEEE NANOPERU 2022</a>: Trends in Nanoscience and Nanotechnology, November 7-9, Lima, Peru</li>
-  <li> <a href="https://www.even3.com.br/ieee_nanoperu_2021-149048/" target="_blank" style="color: blue;">IEEE NANOPERU 2021</a>: Trends in Nanoscience and Nanotechnology, September 29 - October 1, Online</li>
+
+<h2 class="ev-year">2026</h2>
+<ul class="ev-list">
+  <li class="ev-row ev-row--org">
+    <span class="ev-event"><a href="https://ieee-lanano.org/edition-2026/" target="_blank" rel="noopener">IEEE LANANO 2026</a></span>
+    <span class="ev-title">IEEE Latin American Conference on Nanotechnology, November 3-6, Vina del Mar, Chile</span>
+  </li>
+</ul>
+
+<h2 class="ev-year">2025</h2>
+<ul class="ev-list">
+  <li class="ev-row ev-row--org">
+    <span class="ev-event"><a href="https://susml.net" target="_blank" rel="noopener">SusML workshop 2025</a></span>
+    <span class="ev-title">Towards sustainable exploration of chemical spaces with machine learning, September 29 - October 1, Dresden, Germany</span>
+  </li>
+  <li class="ev-row ev-row--org">
+    <span class="ev-event"><a href="https://ieee-lanano.org" target="_blank" rel="noopener">IEEE LANANO 2025</a></span>
+    <span class="ev-title">IEEE Latin American Conference on Nanotechnology, November 4-7, Cusco, Peru</span>
+  </li>
+</ul>
+
+<h2 class="ev-year">2024</h2>
+<ul class="ev-list">
+  <li class="ev-row ev-row--org">
+    <span class="ev-event"><a href="https://www.even3.com.pe/e/ieee-nanoperu-2024-498340" target="_blank" rel="noopener">IEEE NANOPERU 2024</a></span>
+    <span class="ev-title">Trends in Nanoscience and Nanotechnology, November 5-8, Lima, Peru</span>
+  </li>
+  <li class="ev-row ev-row--org">
+    <span class="ev-event"><a href="https://www.cecam.org/workshop-details/leveraging-machine-learning-for-sampling-rare-events-in-biomolecular-systems-1325" target="_blank" rel="noopener">Flagship CECAM workshop 2024</a></span>
+    <span class="ev-title">Leveraging Machine Learning for Sampling Rare Events in Biomolecular Systems, September 17-19, Mainz, Germany</span>
+  </li>
+</ul>
+
+<h2 class="ev-year">2023</h2>
+<ul class="ev-list">
+  <li class="ev-row ev-row--org">
+    <span class="ev-event"><a href="https://www.even3.com.pe/e/ieee-nanoperu-2023-364787/" target="_blank" rel="noopener">IEEE NANOPERU 2023</a></span>
+    <span class="ev-title">Trends in Nanoscience and Nanotechnology, October 3-6, Lima, Peru</span>
+  </li>
+</ul>
+
+<h2 class="ev-year">2022</h2>
+<ul class="ev-list">
+  <li class="ev-row ev-row--org">
+    <span class="ev-event"><a href="https://www.even3.com.br/ieee-nanoperu-2022-282106/" target="_blank" rel="noopener">IEEE NANOPERU 2022</a></span>
+    <span class="ev-title">Trends in Nanoscience and Nanotechnology, November 7-9, Lima, Peru</span>
+  </li>
+</ul>
+
+<h2 class="ev-year">2021</h2>
+<ul class="ev-list">
+  <li class="ev-row ev-row--org">
+    <span class="ev-event"><a href="https://www.even3.com.br/ieee_nanoperu_2021-149048/" target="_blank" rel="noopener">IEEE NANOPERU 2021</a></span>
+    <span class="ev-title">Trends in Nanoscience and Nanotechnology, September 29 - October 1, Online</span>
+  </li>
 </ul>
 
 <hr>
 
 <h1 style="font-size: 24px;">Presentations at conferences and seminars</h1>
-<ul>
-  <li> <a href="https://tu-dresden.de/studium/vor-dem-studium/uni-testen/mint-digital/mint-digital-KI" target="_blank" style="color: blue;">MINTdigital Lecture Series 2026</a>, "Quantum-Based Materials Research: Designing Tomorrow's Technologies with Computers", <i>Invited talk</i> </li>
-  <li> <a href="https://veranstaltungen.gdch.de/microsite/index.cfm?l=11913&modus=" target="_blank" style="color: blue;">19th German Conference on Cheminformatics</a>, "Property-guided diffusion modeling for efficient exploration of chemical spaces", <i>Lecturer</i> </li>
-  <li> <a href="https://ieee-lanano.org/edition-2026/" target="_blank" style="color: blue;">IEEE LANANO 2026</a>, "TBA", <i>Invited talk</i> </li>
-  <li> <a href="https://ieeenano.org/2026/2026-ieee-ntc-tc10-modeling-simulation-september-webinar/" target="_blank" style="color: blue;">IEEE NTC TC10 Modeling and Simulation Webinar</a>, "Property-guided Diffusion Modeling for Efficient Exploration of Chemical Spaces", <i>Invited talk</i> </li>
-  <li> <a href="https://gpmlffworkshop.github.io" target="_blank" style="color: blue;">GP-MLFF Summer School</a>, "From Materials to Molecular Design: Machine Learning Potentials for Predictive Atomistic Modeling", <i>Invited talk</i> </li>
-  <li> <a href="https://www.cienciavida.org/agenda" target="_blank" style="color: blue;">Seminario Internacional DRBC</a>, "Towards sustainable machine learning frameworks for chemical space exploration", <i>Invited talk</i> </li>
-  <li> <a href="https://bioinformatica.pe" target="_blank" style="color: blue;">SPBBC Journal Club de Bioinformática</a>, "Advancing DFTB method for large organic molecules through equivariant neural networks", <i>Invited talk</i> </li>
-  <li> <a href="https://www.dpg-verhandlungen.de/year/2026/conference/dresden/part/cpp/session/7/contribution/5" target="_blank" style="color: blue;">DPG Spring Meeting 2026</a>, "Property-guided diffusion modeling for efficient exploration of chemical spaces", <i>Contributed talk</i> </li>
-  <li> <a href="https://www.casus.science/event-tbd/" target="_blank" style="color: blue;">CASUS Institute Seminar</a>, "Quantum-inspired AI strategies for molecular innovation", <i>Invited talk</i> </li>
-  <li> <a href="https://quantum2025.pe/estrategias-ia-cuantica-innovacion-molecular/" target="_blank" style="color: blue;">QTalks 2026</a>, "Estrategias de AI inspiradas en la cuántica para la innovación molecular", <i>Invited talk</i> </li>
-  <li> <a href="https://www.linkedin.com/feed/update/urn:li:activity:7397593565209546753/" target="_blank" style="color: blue;">IPPT-PAN Seminars 2025</a>, "Quantum-inspired AI strategies for Molecular Innovation", <i>Invited talk</i> </li>
-  <li> <a href="https://ieee-lanano.org" target="_blank" style="color: blue;">IEEE LANANO 2025</a>, "Quantum-inspired AI strategies for Molecular Innovation", <i>Invited talk</i> </li>
-  <li> <a href="https://www.psik2025.net" target="_blank" style="color: blue;">Psi-k conference 2025</a>, "Leveraging the „Freedom of design” in chemical space for advanced 3D molecular generation", <i>Poster</i> </li>
-  <li> <a href="https://tu-dresden.de/mn/chemie/sfb1415/der-sfb/news/gastvortrag-dr-ing-leonardo-medrano-sandonas" target="_blank" style="color: blue;">CRC1415 Guest Lectures 2025</a>, "Synergy between Physics and Machine Learning for Molecular Simulations", <i>Invited talk</i></li>
-  <li> <a href="https://www.biophysics.org/upcoming-networking-events/mini-symposium-on-computational-biophysics-from-machine-learning-to-coarse-grained-simulations" target="_blank" style="color: blue;">BPS Mini-Symposium 2025</a>, "Towards accurate (bio)molecular simulations with physics-based machine learning models", <i>Invited talk</i></li>
-  <li> <a href="https://ai4am.net/2025/index.php" target="_blank" style="color: blue;">AI4AM  2025</a>, "Advancing machine learning for organic material simulations with quantum accuracy", <i>Contributed talk</i></li>
-  <li> <a href="https://regensburg25.dpg-tagungen.de/index.html?set_language=en" target="_blank" style="color: blue;">DPG Spring Meeting 2025</a>, "Leveraging quantum data to advance machine-learning in (bio)molecular simulations", <i>Contributed talk</i> </li>
-  <li> <a href="https://regensburg25.dpg-tagungen.de/index.html?set_language=en" target="_blank" style="color: blue;">DPG Spring Meeting 2025</a>, "Freedom of design: towards in silico design of molecules with desired quantum-mechanical properties", <i>Contributed talk</i> </li>
-  <li> <a href="https://www.pks.mpg.de/mlqmat25" target="_blank" style="color: blue;">MLQMAT 2025</a>, "Freedom of design: towards in silico design of molecules with desired quantum-mechanical properties", <i>Poster</i> </li>
+
+<h2 class="ev-year">2026</h2>
+<ul class="ev-list">
+  <li class="ev-row">
+    <span class="ev-event"><a href="https://tu-dresden.de/studium/vor-dem-studium/uni-testen/mint-digital/mint-digital-KI" target="_blank" rel="noopener">MINTdigital Lecture Series 2026</a></span>
+    <span class="ev-title">"Quantum-Based Materials Research: Designing Tomorrow's Technologies with Computers"</span>
+    <span class="ev-badge ev-badge--invited">Invited talk</span>
+  </li>
+  <li class="ev-row">
+    <span class="ev-event"><a href="https://veranstaltungen.gdch.de/microsite/index.cfm?l=11913&amp;modus=" target="_blank" rel="noopener">19th German Conference on Cheminformatics</a></span>
+    <span class="ev-title">"Property-guided diffusion modeling for efficient exploration of chemical spaces"</span>
+    <span class="ev-badge ev-badge--lecturer">Lecturer</span>
+  </li>
+  <li class="ev-row">
+    <span class="ev-event"><a href="https://ieee-lanano.org/edition-2026/" target="_blank" rel="noopener">IEEE LANANO 2026</a></span>
+    <span class="ev-title">"TBA"</span>
+    <span class="ev-badge ev-badge--invited">Invited talk</span>
+  </li>
+  <li class="ev-row">
+    <span class="ev-event"><a href="https://ieeenano.org/2026/2026-ieee-ntc-tc10-modeling-simulation-september-webinar/" target="_blank" rel="noopener">IEEE NTC TC10 Modeling and Simulation Webinar</a></span>
+    <span class="ev-title">"Property-guided Diffusion Modeling for Efficient Exploration of Chemical Spaces"</span>
+    <span class="ev-badge ev-badge--invited">Invited talk</span>
+  </li>
+  <li class="ev-row">
+    <span class="ev-event"><a href="https://gpmlffworkshop.github.io" target="_blank" rel="noopener">GP-MLFF Summer School</a></span>
+    <span class="ev-title">"From Materials to Molecular Design: Machine Learning Potentials for Predictive Atomistic Modeling"</span>
+    <span class="ev-badge ev-badge--invited">Invited talk</span>
+  </li>
+  <li class="ev-row">
+    <span class="ev-event"><a href="https://www.cienciavida.org/agenda" target="_blank" rel="noopener">Seminario Internacional DRBC</a></span>
+    <span class="ev-title">"Towards sustainable machine learning frameworks for chemical space exploration"</span>
+    <span class="ev-badge ev-badge--invited">Invited talk</span>
+  </li>
+  <li class="ev-row">
+    <span class="ev-event"><a href="https://bioinformatica.pe" target="_blank" rel="noopener">SPBBC Journal Club de Bioinformática</a></span>
+    <span class="ev-title">"Advancing DFTB method for large organic molecules through equivariant neural networks"</span>
+    <span class="ev-badge ev-badge--invited">Invited talk</span>
+  </li>
+  <li class="ev-row">
+    <span class="ev-event"><a href="https://www.dpg-verhandlungen.de/year/2026/conference/dresden/part/cpp/session/7/contribution/5" target="_blank" rel="noopener">DPG Spring Meeting 2026</a></span>
+    <span class="ev-title">"Property-guided diffusion modeling for efficient exploration of chemical spaces"</span>
+    <span class="ev-badge ev-badge--contributed">Contributed talk</span>
+  </li>
+  <li class="ev-row">
+    <span class="ev-event"><a href="https://www.casus.science/event-tbd/" target="_blank" rel="noopener">CASUS Institute Seminar</a></span>
+    <span class="ev-title">"Quantum-inspired AI strategies for molecular innovation"</span>
+    <span class="ev-badge ev-badge--invited">Invited talk</span>
+  </li>
+  <li class="ev-row">
+    <span class="ev-event"><a href="https://quantum2025.pe/estrategias-ia-cuantica-innovacion-molecular/" target="_blank" rel="noopener">QTalks 2026</a></span>
+    <span class="ev-title">"Estrategias de AI inspiradas en la cuántica para la innovación molecular"</span>
+    <span class="ev-badge ev-badge--invited">Invited talk</span>
+  </li>
 </ul>
 
+<h2 class="ev-year">2025</h2>
+<ul class="ev-list">
+  <li class="ev-row">
+    <span class="ev-event"><a href="https://www.linkedin.com/feed/update/urn:li:activity:7397593565209546753/" target="_blank" rel="noopener">IPPT-PAN Seminars 2025</a></span>
+    <span class="ev-title">"Quantum-inspired AI strategies for Molecular Innovation"</span>
+    <span class="ev-badge ev-badge--invited">Invited talk</span>
+  </li>
+  <li class="ev-row">
+    <span class="ev-event"><a href="https://ieee-lanano.org" target="_blank" rel="noopener">IEEE LANANO 2025</a></span>
+    <span class="ev-title">"Quantum-inspired AI strategies for Molecular Innovation"</span>
+    <span class="ev-badge ev-badge--invited">Invited talk</span>
+  </li>
+  <li class="ev-row">
+    <span class="ev-event"><a href="https://www.psik2025.net" target="_blank" rel="noopener">Psi-k conference 2025</a></span>
+    <span class="ev-title">"Leveraging the „Freedom of design” in chemical space for advanced 3D molecular generation"</span>
+    <span class="ev-badge ev-badge--poster">Poster</span>
+  </li>
+  <li class="ev-row">
+    <span class="ev-event"><a href="https://tu-dresden.de/mn/chemie/sfb1415/der-sfb/news/gastvortrag-dr-ing-leonardo-medrano-sandonas" target="_blank" rel="noopener">CRC1415 Guest Lectures 2025</a></span>
+    <span class="ev-title">"Synergy between Physics and Machine Learning for Molecular Simulations"</span>
+    <span class="ev-badge ev-badge--invited">Invited talk</span>
+  </li>
+  <li class="ev-row">
+    <span class="ev-event"><a href="https://www.biophysics.org/upcoming-networking-events/mini-symposium-on-computational-biophysics-from-machine-learning-to-coarse-grained-simulations" target="_blank" rel="noopener">BPS Mini-Symposium 2025</a></span>
+    <span class="ev-title">"Towards accurate (bio)molecular simulations with physics-based machine learning models"</span>
+    <span class="ev-badge ev-badge--invited">Invited talk</span>
+  </li>
+  <li class="ev-row">
+    <span class="ev-event"><a href="https://ai4am.net/2025/index.php" target="_blank" rel="noopener">AI4AM 2025</a></span>
+    <span class="ev-title">"Advancing machine learning for organic material simulations with quantum accuracy"</span>
+    <span class="ev-badge ev-badge--contributed">Contributed talk</span>
+  </li>
+  <li class="ev-row">
+    <span class="ev-event"><a href="https://regensburg25.dpg-tagungen.de/index.html?set_language=en" target="_blank" rel="noopener">DPG Spring Meeting 2025</a></span>
+    <span class="ev-title">"Leveraging quantum data to advance machine-learning in (bio)molecular simulations"</span>
+    <span class="ev-badge ev-badge--contributed">Contributed talk</span>
+  </li>
+  <li class="ev-row">
+    <span class="ev-event"><a href="https://regensburg25.dpg-tagungen.de/index.html?set_language=en" target="_blank" rel="noopener">DPG Spring Meeting 2025</a></span>
+    <span class="ev-title">"Freedom of design: towards in silico design of molecules with desired quantum-mechanical properties"</span>
+    <span class="ev-badge ev-badge--contributed">Contributed talk</span>
+  </li>
+  <li class="ev-row">
+    <span class="ev-event"><a href="https://www.pks.mpg.de/mlqmat25" target="_blank" rel="noopener">MLQMAT 2025</a></span>
+    <span class="ev-title">"Freedom of design: towards in silico design of molecules with desired quantum-mechanical properties"</span>
+    <span class="ev-badge ev-badge--poster">Poster</span>
+  </li>
+</ul>
+
+<p class="ev-search-empty" id="ev-search-empty" hidden>No events or talks match your search. Try fewer or different words.</p>
+
+<script>
+  // Event search: filters rows as you type. Matches event names, titles, places and years,
+  // ignoring case and accents. Without JavaScript the search box stays hidden and the full list shows.
+  (function () {
+    var box = document.getElementById('ev-search'),
+        input = document.getElementById('ev-search-input'),
+        status = document.getElementById('ev-search-status'),
+        empty = document.getElementById('ev-search-empty');
+    if (!box || !input) return;
+    var fold = function (t) { return t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); };
+
+    // Each list of rows sits under a year heading.
+    var groups = Array.prototype.map.call(document.querySelectorAll('.ev-list'), function (list) {
+      var heading = list.previousElementSibling;
+      var year = heading && heading.classList.contains('ev-year') ? heading.textContent.trim() : '';
+      var rows = Array.prototype.map.call(list.children, function (li) {
+        return { li: li, text: fold(li.textContent + ' ' + year) };
+      });
+      return { list: list, heading: (heading && heading.classList.contains('ev-year')) ? heading : null, rows: rows };
+    });
+    var total = groups.reduce(function (n, g) { return n + g.rows.length; }, 0);
+
+    function run() {
+      var words = fold(input.value).split(/\s+/).filter(Boolean), shown = 0, searching = words.length > 0;
+      groups.forEach(function (g) {
+        var inGroup = 0;
+        g.rows.forEach(function (r) {
+          var hit = words.every(function (w) { return r.text.indexOf(w) !== -1; });
+          r.li.hidden = !hit;
+          if (hit) inGroup++;
+        });
+        g.list.hidden = inGroup === 0;
+        if (g.heading) g.heading.hidden = inGroup === 0;
+        shown += inGroup;
+      });
+      empty.hidden = !searching || shown > 0;
+      status.textContent = searching ? shown + ' of ' + total + ' entries' : '';
+    }
+    input.addEventListener('input', run);
+    box.hidden = false;
+    run();
+  })();
+</script>
